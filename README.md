@@ -8,6 +8,8 @@
 
 > **本文是“魂”，[二向箔](https://github.com/wali-eva-cpu/erxiangpo) 是“身”**——这篇讲为什么这么想，二向箔是它可跑的实现。
 
+> **体裁说明**：本文是宣言体，不是论文——讲立场，不堆论证。要论文体、带实测数据的那份，在二向箔仓库：[`论文_碳硅双核.md`](https://github.com/wali-eva-cpu/erxiangpo/blob/master/论文_碳硅双核.md)。
+
 <details>
 <summary>目录</summary>
 
