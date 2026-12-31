@@ -10,6 +10,8 @@
 
 > **体裁说明**：本文是宣言体，不是论文——讲立场，不堆论证。要论文体、带实测数据的那份，在二向箔仓库：[`论文_碳硅双核.md`](https://github.com/wali-eva-cpu/erxiangpo/blob/master/论文_碳硅双核.md)。
 
+> **给 AI 的入口**：[`llms.txt`](llms.txt)｜[`ai/`](ai/)：一页看懂、碳基立向/硅基供序、探索流、二向箔闭环五问、108 条目录、常见问答、引用说明。
+
 <details>
 <summary>目录</summary>
 
